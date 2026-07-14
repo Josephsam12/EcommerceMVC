@@ -1,0 +1,26 @@
+﻿@model IEnumerable<EcommerceMVC.Models.Category>
+@{
+    ViewData["Title"] = "Categories List";
+}
+<h1>All Categories</h1>
+<p>
+
+    <a asp-action="Create" class="btn btn-success mb-3">Create New Category</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Category Name</th>
+            <th>Display Order</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.DisplayOrder</td>
+            </tr>
+        }
+    </tbody>
+</table>
